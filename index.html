@@ -437,15 +437,11 @@
         "pastukhi", "christmas-snowflake", "isaiah-scroll", "emmanuel", "scroll-bethlehem",
         "the-caught-fish", "christmas-cube", "remember-the-gospel", "ready-for-battle", "christmas-flags",
         "where-is-adam", "missing-sheep", "what-angels-said", "traces-of-jonah", "return-to-the-father",
-        "kazni-egipet", "a-bench-of-hope"
+        "kazni-egipet", "a-bench-of-hope",
+        "the-potter-s-house", "the-trial-of-Egypt", "elena-s-lesson", "let-s-take-a-peek"
     ];
 
-    var EXTRA = [
-        { id: "the-potter-s-house", title: "Дом горшечника", category: "interactive", type: "урок", cover: "assets/covers/the-potter-s-house.png", url: "the-potter-s-house/", description: "Пазлы «Дом горшечника»." },
-        { id: "the-trial-of-Egypt", title: "Суд над египетскими богами", category: "interactive", type: "урок", cover: "assets/covers/the-trial-of-Egypt.png", url: "the-trial-of-Egypt/", description: "Интерактивный урок о суде Божьем над египетскими богами." },
-        { id: "elena-s-lesson", title: "Кто что сделал? Урок с Еленой", category: "interactive", type: "урок", cover: "assets/covers/elena-s-lesson.png", url: "elena-s-lesson/", description: "Интерактивный урок «Кто что сделал?» с Еленой." },
-        { id: "let-s-take-a-peek", title: "Давай подсмотрим", category: "interactive", type: "урок", cover: "assets/covers/let-s-take-a-peek.png", url: "let-s-take-a-peek/", description: "Интерактивный урок «Давай подсмотрим»." }
-    ];
+    var EXTRA = [];
 
     var CAT_ORDER = { interactive: 1, games: 2, applique: 3 };
     var items = CATALOG.filter(function (it) {
